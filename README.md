@@ -49,7 +49,7 @@ I enjoy exploring new technologies, learning programming languages and working o
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i= git,github,vscode,canva" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,canva" />
 
 </div>
 
