@@ -1,5 +1,3 @@
-```html
-<!-- ===================== HEADER ===================== -->
 
 <h1 align="center">Hi 👋, I'm Sanchita Mhatre</h1>
 
