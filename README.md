@@ -188,8 +188,6 @@ A wearable safety concept designed to help users send emergency alerts using a m
 
 ### 💜 Thanks for visiting my profile!
 
-*Keep learning. Keep building. Keep growing.*
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:171321&height=120&section=footer" width="100%"/>
 
 </div>
