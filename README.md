@@ -1,191 +1,196 @@
 
-<h1 align="center">Hi 👋, I'm Sanchita Mhatre</h1>
 
-<h3 align="center">
-  Engineering Student | Aspiring Software Developer | Tech Enthusiast
-</h3>
+<!-- ================================================= -->
+<!--                 S A N C H I T A                   -->
+<!-- ================================================= -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+Something+New+Every+Day;Turning+Ideas+Into+Projects;Exploring+Software+%26+Technology;Building+My+Journey+One+Commit+At+A+Time" alt="Typing SVG" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sanchitamhatre75&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sanchitamhatre75?label=Followers&style=flat-square&color=8B5CF6" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/sanchitamhatre75?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=8B5CF6&label=Stars" alt="Stars" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171321,50:8B5CF6,100:EC4899&height=200&section=header&text=Sanchita%20Mhatre&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Student%20%7C%20Aspiring%20Developer&descAlignY=60&animation=fadeIn" width="100%"/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Exploring+Technology+%F0%9F%92%BB;Building+Ideas+%F0%9F%9A%80;Learning+Something+New+Every+Day+%E2%9C%A8;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
 
-<!-- ===================== ABOUT ME ===================== -->
+<br/><br/>
 
-## 💫 About Me
+<img src="https://komarev.com/ghpvc/?username=sanchitamhatre75&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
 
-I'm an engineering student who enjoys exploring technology, learning new programming languages, and turning ideas into practical solutions.
-
-I'm currently building my foundation in software development while exploring different areas of computer science and engineering.
-
-- 🎓 Engineering student with an interest in software development.
-- 🌱 Currently learning **Java and Python**.
-- 💻 Familiar with **HTML and CSS**.
-- 🔭 Interested in building meaningful projects and solving real-world problems.
-- 🏆 Selected among the **Top 45 teams out of 100+ at Smart India Hackathon 2026**.
-- 💡 Interested in innovation, hackathons and collaborative learning.
-- 🎯 Working towards becoming a skilled software developer.
-- 📫 Reach me at: **sanchitamhatre75@gmail.com**
+</div>
 
 ---
 
-<!-- ===================== GITHUB OVERVIEW ===================== -->
+## 💜 About Me
 
-## 📊 GitHub Overview
+Hi! I'm **Sanchita Mhatre**, an engineering student passionate about technology, software development and innovation.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsanchitamhatre75&query=%24.public_repos&label=Public%20Repositories&color=8B5CF6&style=for-the-badge&logo=github" alt="Public repositories" />
-</p>
+I enjoy exploring new technologies, learning programming languages and working on ideas that can solve real-world problems.
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanchitamhatre75&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanchitamhatre75&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-</p>
+- 🎓 Engineering student specializing in EXTC.
+- 💻 Exploring software development and programming.
+- 🌱 Currently learning Java and Python.
+- 🚀 Interested in combining software and hardware technologies.
+- 🏆 Selected among the Top 45 teams (of 100+) at Smart India Hackathon 2026.
+- ✨ Always curious, learning and improving.
 
----
-
-<!-- ===================== CONTRIBUTION STREAK ===================== -->
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=sanchitamhatre75&theme=tokyonight&hide_border=true&short_numbers=true" alt="GitHub contribution streak" />
-</p>
+> "Learning never stops, and every line of code is another step forward."
 
 ---
 
-<!-- ===================== ACTIVITY GRAPH ===================== -->
+## 🛠️ Languages & Technologies
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanchitamhatre75&bg_color=1a1b27&color=a78bfa&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
-
----
-
-<!-- ===================== TECH STACK ===================== -->
-
-## 🛠️ Languages & Tools
+<div align="center">
 
 ### Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python" alt="Java and Python" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,python,js" />
 
 ### Web Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css" />
 
-### Development Tools
+### Tools & Platforms
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,canva" />
+
+</div>
 
 ---
 
-<!-- ===================== FEATURED PROJECTS ===================== -->
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sanchitamhatre75&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanchitamhatre75&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Languages"/>
+
+</div>
+
+---
+
+## ⭐ Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=sanchitamhatre75&theme=midnight-purple&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanchitamhatre75&bg_color=171321&color=c084fc&line=ec4899&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+
+</div>
+
+---
+
+## 🗓️ Contribution Calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/8B5CF6/sanchitamhatre75" width="100%" alt="GitHub Contribution Calendar"/>
+
+</div>
+
+---
 
 ## 🚀 Featured Projects
 
-A few projects that reflect my interest in technology, innovation and problem-solving.
-
-<!--
-IMPORTANT:
-Replace the example repository URLs below with your actual
-GitHub repository URLs before publishing this section.
--->
+A few ideas and engineering projects I've explored:
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Smart Manhole Monitoring System</h3>
-      <p align="center">
-        An IoT-based concept for monitoring manhole conditions
-        using sensors and alert systems to help improve public safety.
-      </p>
-      <p align="center">
-        <strong>Tech:</strong> IoT | Sensors | Embedded Systems
-      </p>
-      <p align="center">
-        <a href="https://github.com/sanchitamhatre75?tab=repositories">
-          Explore repositories →
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Women Safety Wearable</h3>
-      <p align="center">
-        A wearable safety project designed to help send emergency
-        alerts using a microcontroller and GSM communication.
-      </p>
-      <p align="center">
-        <strong>Tech:</strong> Arduino | GSM | Embedded Systems
-      </p>
-      <p align="center">
-        <a href="https://github.com/sanchitamhatre75?tab=repositories">
-          Explore repositories →
-        </a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%">
+
+### 🌧️ Smart Manhole Monitoring System
+
+An IoT-based concept designed to monitor water levels, detect open or damaged manhole covers and alert authorities.
+
+**Focus:** IoT · Sensors · Embedded Systems
+
+</td>
+
+<td width="50%">
+
+### 🌿 Carbon Purifier
+
+A simple air-purification prototype exploring airflow and filtration using accessible materials.
+
+**Focus:** Electronics · Prototyping · Innovation
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+### 🛡️ Women Safety Watch
+
+A wearable safety concept designed to help users send emergency alerts using a microcontroller and GSM communication.
+
+**Focus:** Arduino · GSM · Embedded Systems
+
+</td>
+</tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/sanchitamhatre75?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
-  </a>
-</p>
+<div align="center">
+
+*More projects coming soon! 🚀*
+
+</div>
 
 ---
-
-<!-- ===================== ACHIEVEMENTS ===================== -->
 
 ## 🏆 Achievements & Highlights
 
-- Selected among the **Top 45 teams (of 100+) at Smart India Hackathon 2026**.
-- Participated in a pitching competition.
-- Exploring innovation through engineering projects and hackathons.
-- Continuously learning and improving my development skills.
+<div align="center">
+
+<img src="https://img.shields.io/badge/Smart%20India%20Hackathon%202026-Top%2045%20Teams-8B5CF6?style=for-the-badge" alt="SIH Achievement"/>
+
+<img src="https://img.shields.io/badge/Pitching%20Competition-Participant-EC4899?style=for-the-badge" alt="Pitching Competition"/>
+
+</div>
+
+- Selected among the Top 45 teams out of 100+ teams at Smart India Hackathon 2026.
+- Participated in a pitching competition, gaining experience in presenting ideas.
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
+## 🤝 Let's Connect
 
-## 🌐 Let's Connect
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/sanchitamhatre75">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://instagram.com/sanchitaa_24">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:sanchitamhatre75@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/sanchita">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-<!-- Add your verified LinkedIn profile URL here when ready. -->
+<a href="https://github.com/sanchitamhatre75">
+<img src="https://img.shields.io/badge/GitHub-Follow-171321?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<p align="center">
-  💜 Thanks for visiting my profile!
-  <br/>
-  <b>Keep Learning. Keep Building. Keep Growing.</b>
-</p>
+<a href="mailto:sanchitamhatre75@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" alt="Footer" />
-</p>
+<a href="https://instagram.com/sanchitaa_24">
+<img src="https://img.shields.io/badge/Instagram-Follow-C084FC?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks for visiting my profile!
+
+*Keep learning. Keep building. Keep growing.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:171321&height=120&section=footer" width="100%"/>
+
+</div>
 
